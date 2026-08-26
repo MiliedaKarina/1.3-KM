@@ -1,0 +1,925 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Para nós — 1 ano e 3 meses</title>
+
+    <!-- Fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500;6..96,600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=DM+Mono:wght@400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="paper-noise"></div>
+
+    <div class="floating-leaves" aria-hidden="true">
+        <span>❧</span>
+        <span>❦</span>
+        <span>✿</span>
+        <span>❧</span>
+    </div>
+
+
+    <header class="hero">
+
+        <div class="hero-botanical botanical-left">❦</div>
+        <div class="hero-botanical botanical-right">❧</div>
+
+        <div class="hero-inner">
+
+            <p class="eyebrow reveal">
+                26 · 05 · 2025
+            </p>
+
+            <div class="ornament reveal">
+                <span></span>
+                ✦
+                <span></span>
+            </div>
+
+            <h1 class="hero-title reveal">
+                Nesta vida,<br>
+                <em>nós nos encontramos.</em>
+            </h1>
+
+            <p class="hero-subtitle reveal">
+                Princesa, não poderia deixar passar em branco esse dia especial. 
+                <br>
+                Feliz nós.
+             
+            </p>
+
+            <div class="hero-date reveal">
+                <strong>1</strong>
+                <span>ano</span>
+
+                <i>e</i>
+
+                <strong>3</strong>
+                <span>meses</span>
+            </div>
+
+            <button class="begin-button reveal" id="beginButton">
+                entrar no nosso mundo. 
+                <span>↓</span>
+            </button>
+
+        </div>
+
+        <div class="scroll-indicator">
+            <span>role pra baixo</span>
+            <div></div>
+        </div>
+
+    </header>
+
+
+    <!-- =====================================================
+         OUTRAS VIDAS
+    ====================================================== -->
+
+    <section class="lives section-dark">
+
+        <div class="section-intro reveal">
+
+            <span class="section-number">I</span>
+
+            <p class="eyebrow">antes desta vida</p>
+
+            <h2>
+                Talvez nós já tenhamos<br>
+                <em>nos procurado antes.</em>
+            </h2>
+
+            <p>
+                Não acredito em vidas passadas.
+                Mas é bom imaginar que, em algum lugar,
+                de algum jeito, nossas histórias já tentaram
+                se encontrar.
+            </p>
+
+        </div>
+
+
+        <div class="lives-cards">
+
+            <article class="life-card reveal" data-life="1">
+
+                <div class="life-number">I</div>
+
+                <div class="life-art">
+                    <span>☾</span>
+                </div>
+
+                <h3>Em outra vida</h3>
+
+                <p>
+                    Talvez eu tenha passado por você
+                    sem saber que estava passando pelo
+                    amor da minha vida.
+                </p>
+
+                <button>abrir lembrança</button>
+
+            </article>
+
+
+            <article class="life-card reveal" data-life="2">
+
+                <div class="life-number">II</div>
+
+                <div class="life-art">
+                    <span>❦</span>
+                </div>
+
+                <h3>Em outra, talvez</h3>
+
+                <p>
+                    Talvez tenhamos chegado perto,
+                    mas o tempo tenha sido cruel
+                    demais conosco.
+                </p>
+
+                <button>abrir lembrança</button>
+
+            </article>
+
+
+            <article class="life-card highlight reveal" data-life="3">
+
+                <div class="life-number">III</div>
+
+                <div class="life-art">
+                    <span>♡</span>
+                </div>
+
+                <h3>Mas nesta...</h3>
+
+                <p>
+                    Nossos caminhos finalmente cruzaram.
+                    Você chegou.
+                    Eu cheguei.
+                    E ficamos.
+                </p>
+
+                <button>abrir lembrança</button>
+
+            </article>
+
+        </div>
+
+
+        <div class="life-reveal" id="lifeReveal">
+
+            <button class="close-reveal" id="closeLife">×</button>
+
+            <span id="lifeRevealNumber">I</span>
+
+            <p id="lifeRevealText"></p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         LIVRO
+    ====================================================== -->
+
+    <section class="book-section">
+
+        <div class="section-intro reveal">
+
+            <span class="section-number">II</span>
+
+            <p class="eyebrow">um livro que ainda está sendo escrito</p>
+
+            <h2>
+                A história que<br>
+                <em>finalmente deu certo.</em>
+            </h2>
+
+            <p>
+                Algumas páginas eu lembro.
+                Algumas eu inventei de tanto imaginar.
+                E algumas ainda estão esperando por nós.
+            </p>
+
+        </div>
+
+
+        <div class="book-wrapper reveal">
+
+            <div class="book">
+
+                <div class="book-cover" id="bookCover">
+
+                    <div class="cover-decoration">❦</div>
+
+                    <p>um pequeno livro sobre</p>
+
+                    <h3>
+                        Karina<br>
+                        <em>&</em><br>
+                        Milie
+                    </h3>
+
+                    <span>26 · 05 · 2025</span>
+
+                    <button id="openBook">
+                        abrir
+                    </button>
+
+                </div>
+
+
+                <div class="book-pages" id="bookPages">
+
+                    <button class="book-close" id="closeBook">×</button>
+
+                    <div class="book-page">
+
+                        <span class="chapter">capítulo I</span>
+
+                        <h3>Quando tudo começou</h3>
+
+                        <div class="page-line"></div>
+
+                        <p>
+                            26 de maio de 2025.
+                        </p>
+
+                        <p>
+                            Existe uma diferença entre conhecer alguém
+                            e perceber que aquela pessoa vai fazer parte
+                            da sua história.
+                        </p>
+
+                        <p>
+                            Eu ainda não sabia o tamanho da história.
+                            Só sabia que queria continuar lendo.
+                        </p>
+
+                    </div>
+
+
+                    <div class="book-page second-page">
+
+                        <span class="chapter">capítulo II</span>
+
+                        <h3>As pequenas coisas</h3>
+
+                        <div class="page-line"></div>
+
+                        <p>
+                            E então vieram as coisas pequenas.
+                        </p>
+
+                        <p>
+                            As conversas que não precisavam de motivo.
+                            As risadas por coisas bestas.
+                            Os detalhes seus que eu comecei a guardar
+                            sem perceber.
+                        </p>
+
+                        <p class="handwritten">
+                            Foi aí que você começou a morar em mim, gatinha.
+                        </p>
+
+                    </div>
+
+
+                    <div class="book-page third-page">
+
+                        <span class="chapter">capítulo III</span>
+
+                        <h3>1 ano e 3 meses</h3>
+
+                        <div class="page-line"></div>
+
+                        <p>
+                            E olha nós aqui.
+                        </p>
+
+                        <p>
+                            1 ano.
+                            3 meses.
+                            E ainda parece pouco perto de tudo
+                            que eu quero viver com VOCÊ.
+                        </p>
+
+                        <p>
+                            Ei, essa página não precisa de muita coisa.
+                        </p>
+
+                        <p class="handwritten">
+                            Nós chegamos até aqui.
+                        </p>
+
+                    </div>
+
+
+                    <div class="book-page last-page">
+
+                        <span class="chapter">última página</span>
+
+                        <h3>Por enquanto.</h3>
+
+                        <div class="page-line"></div>
+
+                        <p>
+                            Esta página está vazia.
+                        </p>
+
+                        <p>
+                            Não porque acabou.
+                        </p>
+
+                        <p>
+                            Mas porque ainda precisamos
+                            viver o que vai ser escrito nela.
+                        </p>
+
+                        <p class="handwritten">
+                            E você irá me ajudar.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         PEQUENAS COISAS
+    ====================================================== -->
+
+    <section class="little-things">
+
+        <div class="section-intro reveal">
+
+            <span class="section-number">III</span>
+
+            <p class="eyebrow">coisas pequenas</p>
+
+            <h2>
+                Você talvez nem perceba,<br>
+                <em>mas eu reparo.</em>
+            </h2>
+
+            <p>
+                Porque amar alguém também é decorar
+                as pequenas coisas (mesmo que eu não lembre tudo) .
+            </p>
+
+        </div>
+
+
+        <div class="objects-table reveal">
+
+            <div class="object object-key" data-object="key">
+                <span class="object-icon">⌕</span>
+                <span class="object-name">uma chave</span>
+            </div>
+
+            <div class="object object-cup" data-object="cup">
+                <span class="object-icon"> 🧣 </span>
+                <span class="object-name">uma venda</span>
+            </div>
+
+            <div class="object object-flower" data-object="flower">
+                <span class="object-icon">❀</span>
+                <span class="object-name">uma flor</span>
+            </div>
+
+            <div class="object object-photo" data-object="photo">
+                <span class="object-icon">▣</span>
+                <span class="object-name">uma fotografia</span>
+            </div>
+
+            <div class="object object-ribbon" data-object="ribbon">
+                <span class="object-icon">💍</span>
+                <span class="object-name">Alianças</span>
+            </div>
+
+            <div class="object object-letter" data-object="letter">
+                <span class="object-icon">✉</span>
+                <span class="object-name">um envelope</span>
+            </div>
+
+        </div>
+
+
+        <div class="object-modal" id="objectModal">
+
+            <button id="closeObject">×</button>
+
+            <span id="objectModalIcon">❀</span>
+
+            <p class="eyebrow" id="objectModalTitle">
+                uma coisa pequena
+            </p>
+
+            <p id="objectModalText"></p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         NOSSA CASA
+    ====================================================== -->
+
+    <section class="house-section section-dark">
+
+        <div class="section-intro reveal">
+
+            <span class="section-number">IV</span>
+
+            <p class="eyebrow">uma coisa que ainda não existe</p>
+
+            <h2>
+                Nossa casa.
+            </h2>
+
+            <p>
+. 
+
+        </div>
+
+
+        <div class="house-container reveal">
+
+            <div class="house">
+
+                <div class="house-roof"></div>
+
+                <div class="house-body">
+
+                    <div class="house-window window-left" data-room="window">
+                        <span></span>
+                    </div>
+
+                    <div class="house-window window-right" data-room="window">
+                        <span></span>
+                    </div>
+
+                    <div class="house-door" data-room="door">
+                        <span class="door-knob"></span>
+                    </div>
+
+                    <div class="house-chimney"></div>
+
+                </div>
+
+                <div class="house-garden">
+
+                    <span class="plant plant-one">🌿</span>
+                    <span class="plant plant-two">🌿</span>
+                    <span class="plant plant-three">🌷</span>
+
+                </div>
+
+            </div>
+
+
+            <div class="house-labels">
+
+                <button data-room="door">porta</button>
+                <button data-room="window">janela</button>
+                <button data-room="garden">jardim</button>
+                <button data-room="kitchen">cozinha</button>
+                <button data-room="room">quarto</button>
+                <button data-room="balcony">varanda</button>
+
+            </div>
+
+        </div>
+
+
+        <div class="room-message" id="roomMessage">
+
+            <button id="closeRoom">×</button>
+
+            <span>❦</span>
+
+            <h3 id="roomTitle">Nossa casa</h3>
+
+            <p id="roomText"></p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         QUIZ
+    ====================================================== -->
+
+    <section class="quiz-section">
+
+        <div class="section-intro reveal">
+
+            <span class="section-number">V</span>
+
+            <p class="eyebrow">uma prova mais importante que concurso</p>
+
+            <h2>
+                Você realmente<br>
+                <em>me conhece?</em>
+            </h2>
+
+            <p>
+                Sem cola. Eu vou saber🧐 .
+            </p>
+
+        </div>
+
+
+        <div class="quiz-box reveal">
+
+            <div class="quiz-progress">
+                <span id="quizProgress">01 / 05</span>
+            </div>
+
+            <div id="quizContent">
+
+                <p class="quiz-question" id="quizQuestion"></p>
+
+                <div class="quiz-options" id="quizOptions"></div>
+
+            </div>
+
+
+            <div class="quiz-result" id="quizResult">
+
+                <span class="result-flower">❀</span>
+
+                <p class="eyebrow">resultado</p>
+
+                <h3 id="resultTitle"></h3>
+
+                <p id="resultText"></p>
+
+                <button id="restartQuiz">
+                    tentar de novo
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         FUTURO
+    ====================================================== -->
+
+    <section class="future-section section-dark">
+
+        <div class="section-intro reveal">
+
+            <span class="section-number">VI</span>
+
+            <p class="eyebrow">ainda não aconteceu</p>
+
+            <h2>
+                Coisas que<br>
+                <em>ainda não existem.</em>
+            </h2>
+
+            <p>
+                E talvez essa seja a parte mais bonita.
+                Ainda tem tanta coisa para acontecer, mo.
+            </p>
+
+        </div>
+
+
+        <div class="future-grid reveal">
+
+            <article class="future-card">
+                <span>01</span>
+                <h3>uma fotografia</h3>
+                <p>
+                    Uma foto nossa que ainda não existe.
+                </p>
+            </article>
+
+            <article class="future-card">
+                <span>02</span>
+                <h3>um lugar</h3>
+                <p>
+                    Uma cidade que ainda não conhecemos.
+                </p>
+            </article>
+
+            <article class="future-card">
+                <span>03</span>
+                <h3>uma piada</h3>
+                <p>
+                    Uma piada interna que ainda nem inventamos.
+                </p>
+            </article>
+
+            <article class="future-card">
+                <span>04</span>
+                <h3>um domingo</h3>
+                <p>
+                    Um domingo qualquer daqui a alguns anos.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         VIAGEM — DETALHE DO FUTURO
+    ====================================================== -->
+
+    <section class="travel-section">
+
+        <div class="section-intro reveal">
+
+            <span class="section-number">VII</span>
+
+            <p class="eyebrow">um pequeno plano</p>
+
+            <h2>
+                Próxima parada:<br>
+                <em>2 anos.</em>
+            </h2>
+
+            <p>
+                Reserve já seu assento.
+            </p>
+
+        </div>
+
+
+        <div class="ticket reveal">
+
+            <div class="ticket-main">
+
+                <div class="ticket-top">
+                    <span>LOVE AIRWAYS</span>
+                    <span>№ 0527</span>
+                </div>
+
+                <div class="ticket-destination">
+
+                    <div>
+                        <small>de</small>
+                        <strong>nós</strong>
+                    </div>
+
+                    <div class="ticket-plane">✈</div>
+
+                    <div>
+                        <small>para</small>
+                        <strong>onde?</strong>
+                    </div>
+
+                </div>
+
+                <div class="ticket-info">
+
+                    <div>
+                        <small>passageiras</small>
+                        <strong>Karina + Milie</strong>
+                    </div>
+
+                    <div>
+                        <small>data</small>
+                        <strong>26.05.2027</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="ticket-stub">
+
+                <p>escolha um destino</p>
+
+                <div class="destinations">
+
+                    <button data-destination="Paris">
+                        Paris
+                    </button>
+
+                    <button data-destination="Gramado">
+                        Gramado
+                    </button>
+
+                    <button data-destination="lençóis maranhenses">
+                        Lençóis maranhenses
+                    </button>
+
+                </div>
+
+                <strong id="destinationResult">
+                    ainda não decidido
+                </strong>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         CERTIFICADO
+    ====================================================== -->
+
+    <section class="certificate-section">
+
+        <div class="certificate reveal">
+
+            <div class="certificate-inner">
+
+                <p class="eyebrow">
+                    documento oficialmente necessário. 
+                </p>
+
+                <h2>
+                    Certificado<br>
+                    <em>de nós duas</em>
+                </h2>
+
+                <div class="certificate-line"></div>
+
+                <div class="certificate-data">
+
+                    <p>
+                        <span>nome</span>
+                        Karina Linda
+                    </p>
+
+                    <p>
+                        <span>início</span>
+                        26.05.2025
+                    </p>
+
+                    <p>
+                        <span>tempo</span>
+                        1 ano e 3 meses
+                    </p>
+
+                    <p>
+                        <span>estado</span>
+                        apaixonadas
+                    </p>
+
+                    <p>
+                        <span>validade</span>
+                        indeterminada
+                    </p>
+
+                    <p>
+                        <span>jurisdição</span>
+                        todas as vidas
+                    </p>
+
+                </div>
+
+                <div class="certificate-stamp">
+                    ♥
+                </div>
+
+                <p class="certificate-footer">
+                    renovação automática enquanto houver amor
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         CARTA FINAL
+    ====================================================== -->
+
+    <section class="final-section section-dark">
+
+        <div class="final-room">
+
+            <div class="candle"></div>
+
+            <div class="final-envelope" id="finalEnvelope">
+
+                <div class="envelope-back"></div>
+
+                <div class="envelope-front"></div>
+
+                <div class="envelope-flap"></div>
+
+                <span>para você</span>
+
+            </div>
+
+            <p class="eyebrow">
+                última coisa
+            </p>
+
+            <h2>
+                Para a Karina<br>
+                <em>de qualquer vida.</em>
+            </h2>
+
+            <button id="openFinalLetter">
+                abrir envelope
+            </button>
+
+        </div>
+
+
+        <div class="final-letter" id="finalLetter">
+
+            <button id="closeFinalLetter">×</button>
+
+            <span class="letter-decoration">❦</span>
+
+            <p>
+                Se eu te encontrar em outra vida,
+                espero que dessa vez eu também te reconheça.
+            </p>
+
+            <p>
+                Espero que o caminho seja gentil com a gente.
+                Que o tempo não atrapalhe.
+            </p>
+
+            <p>
+                Mas se esta for a vida em que finalmente
+                nos encontramos...
+            </p>
+
+            <p class="strong">
+                então eu não preciso de outra.
+            </p>
+
+            <p class="strong">
+                Eu só quero continuar esta.
+            </p>
+
+            <span class="letter-signature">
+                com amor,<br>
+                Sua namorada.
+            </span>
+
+        </div>
+
+    </section>
+    </div>
+            <div class="projector-light"></div>
+
+        </div>
+
+    </section>
+
+
+    <footer>
+
+        <div class="footer-ornament">
+            ❦
+        </div>
+
+        <p>
+            26.05.2025 — ∞
+        </p>
+
+        <h3>
+            Nesta vida,<br>
+            nós nos encontramos.
+        </h3>
+
+        <small>
+            feito especialmente para Karina Lima
+        </small>
+
+
+    </footer>
+ <div class="toast" id="toast"></div>
+    <script src="script.js"></script>
+</body>
+</html>
